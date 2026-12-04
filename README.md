@@ -78,6 +78,10 @@ Pushing to `main` builds the app and puts it in the `clockmastereasy/` folder of
 
 The app is served from a `clockmastereasy` sub-path: `<base href>` in [`wwwroot/index.html`](src/ClockMasterEasy/wwwroot/index.html) is `clockmastereasy`.
 
+## Changelog
+
+See [CHANGELOG.md](CHANGELOG.md) for what changed in each deployed version. It is rebuilt from the commit history after every deploy (`.github/workflows/changelog.yml`).
+
 ## License & Authorship
 
 This project is distributed under the terms of the [MIT License](LICENSE).
